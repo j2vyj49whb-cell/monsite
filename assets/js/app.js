@@ -3,7 +3,7 @@
   "use strict";
 
   const COURSES = window.COURSES || {};
-  const ORDER = ["ansible", "terraform", "tiering"].filter((k) => COURSES[k]);
+  const ORDER = ["ansible", "terraform", "tiering", "devsecops"].filter((k) => COURSES[k]);
   const app = document.getElementById("app");
 
   /* ================= État & stockage ================= */
@@ -177,7 +177,7 @@
         <div>
           <div class="eyebrow">Formation interactive · niveau pro</div>
           <h1>Automatise, provisionne, <em>cloisonne</em>.</h1>
-          <p class="lead">Trois parcours pour passer du premier playbook à l'architecture sécurisée : Ansible pour configurer, Terraform pour provisionner, le Tiering pour protéger l'Active Directory. Tu lis, tu tapes de vraies commandes, tu corriges du vrai code, tu passes ta ceinture.</p>
+          <p class="lead">Quatre parcours pour passer du premier playbook à l'architecture sécurisée : Ansible pour configurer, Terraform pour provisionner, le Tiering pour protéger l'Active Directory, DevSecOps pour sécuriser toute la chaîne de livraison. Tu lis, tu tapes de vraies commandes, tu corriges du vrai code, tu passes ta ceinture.</p>
           <div class="hero-actions">
             ${resume && resumeLabel ? `<a class="btn btn-primary" href="#${resume}">Reprendre : ${esc(resumeLabel)}</a>` : `<a class="btn btn-primary" href="#ansible-l1">Commencer par Ansible</a>`}
             <a class="btn btn-ghost" href="#profil">Ma progression</a>
@@ -198,7 +198,7 @@ srv-app02 : <span class="ok">ok=1</span> <span class="ch">changed=2</span> faile
       </div></section>
 
       <section class="section"><div class="wrap">
-        <div class="section-head"><h2>Les trois modules</h2><p>Chaque module se termine par un examen et un certificat.</p></div>
+        <div class="section-head"><h2>Les quatre modules</h2><p>Chaque module se termine par un examen et un certificat.</p></div>
         <div class="mod-cards">
           ${ORDER.map((m) => { const c = COURSES[m], p = modProgress(m); return `
           <a class="mod-card mod-${m}" href="#${m}">

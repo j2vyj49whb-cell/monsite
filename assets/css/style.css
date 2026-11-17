@@ -17,6 +17,8 @@
   --terraform-soft: #eeeafd;
   --tiering: #b77b0d;
   --tiering-soft: #fbf1dc;
+  --devsecops: #0f8a6a;
+  --devsecops-soft: #dff5ee;
   --ok: #1f8a4c;
   --ok-soft: #e3f4ea;
   --bad: #c2372f;
@@ -46,6 +48,7 @@
     --ansible: #ff6b63; --ansible-soft: #3a1a1c;
     --terraform: #a18bff; --terraform-soft: #261f47;
     --tiering: #f2b53c; --tiering-soft: #3a2c10;
+    --devsecops: #3fd1a6; --devsecops-soft: #10342a;
     --ok: #4cc983; --ok-soft: #12301f; --bad: #ff6b63; --bad-soft: #3a1a1c; --warn: #f2b53c; --warn-soft: #3a2c10;
     --code-bg: #0a0e15;
     --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
@@ -59,6 +62,7 @@
   --ansible: #ff6b63; --ansible-soft: #3a1a1c;
   --terraform: #a18bff; --terraform-soft: #261f47;
   --tiering: #f2b53c; --tiering-soft: #3a2c10;
+    --devsecops: #3fd1a6; --devsecops-soft: #10342a;
   --ok: #4cc983; --ok-soft: #12301f; --bad: #ff6b63; --bad-soft: #3a1a1c; --warn: #f2b53c; --warn-soft: #3a2c10;
   --code-bg: #0a0e15;
   --shadow: 0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
@@ -122,6 +126,7 @@ main { flex: 1; outline: none; }
 .mod-ansible { --m: var(--ansible); --m-soft: var(--ansible-soft); }
 .mod-terraform { --m: var(--terraform); --m-soft: var(--terraform-soft); }
 .mod-tiering { --m: var(--tiering); --m-soft: var(--tiering-soft); }
+.mod-devsecops { --m: var(--devsecops); --m-soft: var(--devsecops-soft); }
 .btn-mod { background: var(--m); color: #fff; }
 :root[data-theme="dark"] .btn-mod { color: #0c1017; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn-mod { color: #0c1017; } }
@@ -148,7 +153,7 @@ main { flex: 1; outline: none; }
 .section-head h2 { font-size: 1.5rem; }
 .section-head p { margin: 0; color: var(--fg-2); }
 
-.mod-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.mod-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 @media (max-width: 900px) { .mod-cards { grid-template-columns: 1fr; } }
 .mod-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--fg); position: relative; overflow: hidden; transition: border-color .15s, transform .15s; }
 .mod-card:hover { border-color: var(--m); transform: translateY(-2px); }

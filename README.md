@@ -5,6 +5,7 @@ Plateforme de formation interactive, en français, pour atteindre un niveau prof
 - **Ansible** : 12 leçons, 40 exercices, examen de 20 questions
 - **Terraform** : 10 leçons, 27 exercices, examen de 18 questions
 - **Tiering Active Directory** : 12 leçons, 33 exercices, examen de 22 questions
+- **DevSecOps** : 8 leçons, 22 exercices, examen de 20 questions
 
 Chaque leçon mélange cours, terminal simulé (vraies commandes `ansible`, `terraform`, PowerShell), exercices de code vérifiés automatiquement, mises en situation et quiz. La progression (XP, ceintures, badges, certificats) est enregistrée dans le navigateur.
 
